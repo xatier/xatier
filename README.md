@@ -13,6 +13,7 @@
 - Computer security
 - Compilers (Clang/LLVM)
 - GPU computing
+- Brewing ☕ and 🍵
 
 ## I use
 
@@ -22,6 +23,7 @@
 - [vim](https://github.com/vim/vim)
 - [ranger](https://github.com/ranger/ranger)
 - [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode.html)
+- [ghostty](https://github.com/ghostty-org/ghostty)
 - [my rc files](https://github.com/xatier/rc-files)
 - [my dockerfiles collections](https://github.com/xatier/dockerfiles)
 - my browser extensions
@@ -41,12 +43,13 @@
 - [Zettlr](https://github.com/Zettlr/Zettlr)
 - [Microsoft Edge](https://www.microsoft.com/en-us/edge)
 - [McBopomofo for fcitx5](https://github.com/openvanilla/fcitx5-mcbopomofo)
-- [whoogle-search](https://github.com/benbusby/whoogle-search) w/ [whoogle-azure](https://github.com/xatier/whoogle-azure)
-- [redlib](https://github.com/redlib-org/redlib) w/ [libreddit-azure](https://github.com/xatier/libreddit-azure)
-- [invidious](https://github.com/iv-org/invidious)
+- ~~[whoogle-search](https://github.com/benbusby/whoogle-search) w/ [whoogle-azure](https://github.com/xatier/whoogle-azure)~~
+- ~~[redlib](https://github.com/redlib-org/redlib) w/ [libreddit-azure](https://github.com/xatier/libreddit-azure)~~
+- ~~[invidious](https://github.com/iv-org/invidious)~~
 - [Filco keyboards](https://www.diatec.co.jp/en/)
 - [Kensington SlimBlade Trackball](https://www.kensington.com/)
 - [Logitech Lift Vertical Ergonomic Mouse](https://www.logitech.com/)
+- [Apple Vision Pro](https://www.apple.com/apple-vision-pro/)
 
 ## I speak
 
